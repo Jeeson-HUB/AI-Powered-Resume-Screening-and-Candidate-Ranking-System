@@ -1,0 +1,9 @@
+pandas 
+numpy
+matplotlib
+nltk 
+spacy 
+scikit-learn 
+tqdm 
+pdfplumber
+python-docx
